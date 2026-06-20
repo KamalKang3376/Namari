@@ -1,0 +1,375 @@
+body{
+    background-color: #fcfcfc;
+    font-family:  "Raleway", sans-serif;    
+}
+/* nav bar start */
+nav{
+    display: flex;
+    gap:70px;
+    margin:40px;
+}
+.logo-text{
+    font-family: "Raleway", sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    margin-top: 1%;
+
+}
+.nav-list{
+    display: flex;
+    margin-top: 3px;
+}
+.nav-list li{
+    list-style-type: none;
+    padding:5%;
+    font-weight: 400;
+}
+.nav-list li:hover{
+    color:grey;
+}
+.social-icons {
+    margin-top: 15px;
+    margin-left: 300px;
+}
+.social-icons i{
+    padding:7px;
+}
+/* ending of nav bar */
+.text-content{
+    margin-left:100px;
+}
+.text-content h1{
+    font-family: "Raleway", sans-serif;
+    font-size:70px;
+    font-weight:900;
+}
+.text-content p{
+    font-family: "Raleway", sans-serif;
+    font-size:large;
+    font-weight: 200;
+    line-height: 25px;
+    text-align: justify;
+}
+.text-content hr {
+    height: 7px;
+    width: 50px;
+    background-color: #d2b356;
+    border: none;
+    float: left;
+}
+.text-content button{
+    font-family: "Raleway", sans-serif;
+    font-size: 20px;
+    font-weight:600;
+    margin-top:70px;
+    margin-left: -50px;
+    border: 3px solid black;
+    height:50px ;
+    width: 250px;
+}
+.text-content button:hover{
+    color: #d2b356;
+    border: 3px solid  #d2b356;
+}
+
+.main-content{
+    display:flex;
+    gap:20px; 
+}
+.image-content{
+    height:40vh;
+    margin-right:150px;
+}
+/* ending of first page */
+.second-page{
+    display:flex;
+    font-family: "Raleway", sans-serif;
+    margin-top: 10%;
+    gap:70px;
+
+}
+.second-page h3{
+    font-size:300;
+    font-weight:600;
+}
+.para-content{
+    width: 500px;
+    margin-left: 40px;
+}
+.para-content h4{
+    color:grey
+}
+.para-content p{
+    text-align: justify;
+    font-size:16px;
+    color:grey;
+    margin-top:15%;
+    line-height: 25px;
+}
+.para-content hr {
+    height: 5px;
+    width: 30px;
+    background-color: #d2b356;
+    border: none;
+    float: left;
+}
+.info-content{
+    font-family:  "Raleway", sans-serif;
+    font-size:15px;
+    display: grid;
+    grid-gap: 80px;
+    grid-template-columns: 300px 300px ;
+    text-align: justify;
+}
+.info-content h3{
+    font-weight:800;
+}
+#icons {
+    color:#d2b356;
+    font-size: 35px;
+}
+/* ending of second page */
+.gallery {
+    margin-top: 16%;
+    margin-left:20px;
+    margin-right: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+}
+.gallery img {
+    width: 100%;
+    height: auto;
+}
+.gallery img:hover{
+    transition: ease-out 0.3s;
+    opacity: 0.5;
+}
+/* ending of image page */
+.content-section{
+    display:flex;
+    gap: 10px;
+    font-family: "Raleway", sans-serif;
+    margin-top:10%;
+}
+.left-content{
+    font-size:22px ;
+    text-align: end;
+    line-height :35px;
+    margin-right: -5%;
+
+}
+.middle-content{
+    margin-left: 10%;
+
+}
+.middle-content h3{
+    letter-spacing: 3px;
+    color:grey
+}
+.middle-content h2{
+    margin-top: 15px;
+    font-size: 35px;
+
+}
+.middle-content button{
+    border: 3px solid black;
+    height:50px ;
+    width: 250px;
+    font-size: 20px;
+    font-weight:600;
+    margin-top: 40px;
+
+}
+.middle-content button:hover{
+    color:#d2b356;
+    border:3px solid #d2b356;
+}
+.middle-content hr{
+    height: 5px;
+    width: 30px;
+    background-color: #d2b356;
+    border: none;
+    float: left;
+}
+.para-1{
+    margin-top: 70px;
+    color:grey
+}
+.middle-content p{
+    letter-spacing: 1px;
+}
+.right-content img{
+    height: 100vh;
+    width: 30vw;
+}
+/* feedback section */
+.feedback-section{
+     margin-top: 20px;
+}
+.section-headings{
+    text-align: center;
+}
+.feedback-section h3{
+    color:grey;
+    font-size: 20px;
+}
+.feedback-section h2{
+    font-size: 30px;
+    font-weight:30px;
+}
+.feedback-section hr{
+    height: 5px;
+    width: 30px;
+    background-color: #d2b356;
+    border: none;
+    float: center;
+}
+/* user section */
+.user-section{
+    display:flex;
+    margin:20px;
+    padding:20px;
+    line-height: 25px ;
+    
+
+}
+.user-section img{
+    float: center;
+
+}
+.user-section p{
+    text-align: center;
+    margin-top:5%;
+}
+.user-section footer{
+    text-align: center;
+    margin-top: 2%;
+}
+.user-1 img{
+    height:120px;
+    width:120x;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    margin-left:40%;
+    
+}
+.user-2 img{
+    height:120px;
+    width:120x;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    margin-left:40%;
+}
+.user-3 img{
+    height:120px;
+    width:120x;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    margin-left:40%;
+}
+.companies-section{
+    display: flex;
+    margin:20px;
+    padding:20px;
+}
+.companies-use h3{
+    color:grey;
+}
+.companies-use hr{
+    height: 5px;
+    width: 30px;
+    background-color: #d2b356;
+    border: none;
+    float: left;
+}
+.companies-use p{
+    text-align: justify;
+    margin-top:60px;
+    line-height: 25px;
+}
+.companies-logo{
+    margin-left:10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+}
+.companies-logo img {
+    width: 100%;
+    height: auto;
+}
+.companies-logo img:hover{
+    background-color: rgba(0, 0, 0, 0.8);
+    transition: ease-out 0.3s ;
+    opacity: 1;
+}
+.last-section{
+     background-color: lightgrey;
+}
+.last-heading-section{
+    text-align: center;
+    
+}
+.last-heading-section h4{
+    color:grey;
+    text-align: center;
+    padding: 40px;
+}
+.last-heading-section h2{
+    font-size: 40px;
+}
+.last-heading-section hr{
+    height: 5px;
+    width: 30px;
+    background-color: #d2b356;
+    border: none;
+    float: center;
+}
+.list-section{
+    display:flex;
+    margin: 20px;
+    padding: 90px;
+    justify-content: space-around;
+    gap:30px;
+    
+}
+.list-section h3{
+    text-align:center;
+}
+.list-section p{
+    color: grey;
+    text-align:center;
+}
+.first-list , .middle-list, .last-list{
+    background-color:#fcfcfc;
+    border: 4px solid black;
+}
+.price{
+    font-size:40px;
+    font-weight:600;
+    text-align: center;
+}
+#for-bg{
+    background-color:#fcfcfc;
+}
+.list-1, .list-2, .list-3{
+    list-style-type:none;
+    margin-left:20%;
+    line-height:40px;
+    text-align: justify;
+}
+.list-section button{
+    height:40px;
+    width:120px;
+    border:2px solid black;
+    margin-left:30% ;
+    margin-bottom: 10%;
+    font-size:15px;
+}
+
+
+
+
+    
+    
+
